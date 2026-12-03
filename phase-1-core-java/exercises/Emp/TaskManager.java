@@ -16,7 +16,7 @@ public void addTask(Task task)
     {
        boolean remove = list.removeIf(task -> task.getId() == id);
        if(remove) {
-           System.out.println("Task remove successfully");
+           System.out.println("Task removed successfully");
        }else
            System.out.println("Task not found");
     }
