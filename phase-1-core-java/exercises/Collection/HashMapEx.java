@@ -86,7 +86,7 @@ class HashMapEx {
         for(int age : ages.values()){
             totalAge+=age;
         }
-        System.out.println(totalAge);
+        System.out.println("Average age: " + (totalAge / ages.size()));
 
     }
 }
